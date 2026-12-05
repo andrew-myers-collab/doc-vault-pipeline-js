@@ -1,5 +1,7 @@
 # doc-vault-pipeline-js
 
+[![ci](https://github.com/andrew-myers-collab/doc-vault-pipeline-js/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/doc-vault-pipeline-js/actions/workflows/ci.yml)
+
 Teams keep knowledge in Word, Excel and PowerPoint files that search tools and language models cannot read well, and those files often hold pasted passwords and keys. `docvault` converts a folder of office documents into a Markdown vault with source, hash and date front matter, and scans every output file for plaintext secrets. It writes a findings report with redacted previews. This is the JavaScript (Node 22, no dependencies) port of `doc-vault-pipeline`, which is written in Python. It has the same rules, rule kinds, report fields and exit codes, so you can compare the two implementations.
 
 ## Quick start
