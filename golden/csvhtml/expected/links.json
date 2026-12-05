@@ -1,0 +1,36 @@
+{
+  "documents": {
+    "odd.csv": {
+      "output": "odd.csv.md",
+      "tags": [],
+      "links": [],
+      "backlinks": []
+    },
+    "odd.html": {
+      "output": "odd.html.md",
+      "tags": [],
+      "links": [
+        {
+          "kind": "broken",
+          "target": "u v",
+          "resolved": null,
+          "reason": "not found"
+        }
+      ],
+      "backlinks": []
+    },
+    "ragged.csv": {
+      "output": "ragged.csv.md",
+      "tags": [],
+      "links": [],
+      "backlinks": []
+    },
+    "single.csv": {
+      "output": "single.csv.md",
+      "tags": [],
+      "links": [],
+      "backlinks": []
+    }
+  },
+  "tags": {}
+}

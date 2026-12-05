@@ -1,0 +1,17 @@
+Subject: Related test
+From: A <a@example.test>
+To: b@example.test
+MIME-Version: 1.0
+Content-Type: multipart/related; boundary="REL"; type="text/html"
+
+--REL
+Content-Type: text/html; charset=utf-8
+
+<p>Inline <img src="cid:x"> image</p>
+--REL
+Content-Type: image/png
+Content-ID: <x>
+Content-Transfer-Encoding: base64
+
+iVBORw==
+--REL--

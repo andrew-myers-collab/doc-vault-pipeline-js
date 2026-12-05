@@ -1,0 +1,14 @@
+From: a@example.test
+To: b@example.test
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="BB"
+
+--BB
+Content-Type: text/plain; charset=utf-8
+
+Plain version
+--BB
+Content-Type: text/html; charset=utf-8
+
+<p>HTML version</p>
+--BB--

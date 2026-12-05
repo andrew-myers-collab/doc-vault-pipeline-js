@@ -1,0 +1,28 @@
+{
+  "converted": [
+    {
+      "source": "odd.csv",
+      "outputs": 1
+    },
+    {
+      "source": "odd.html",
+      "outputs": 1
+    },
+    {
+      "source": "ragged.csv",
+      "outputs": 1
+    },
+    {
+      "source": "single.csv",
+      "outputs": 1
+    }
+  ],
+  "skipped": [],
+  "errors": [],
+  "findings": [],
+  "unchanged": [],
+  "removed": [],
+  "suppressed": [],
+  "baseline_stale": 0,
+  "baseline_expired": []
+}

@@ -1,0 +1,2 @@
+Old notes. See [[thread.eml]] and [[missing_page]]. #vendor-review
+Legacy key, already rotated: AKIAIOSFODNN7EXAMPLE  docvault:ignore

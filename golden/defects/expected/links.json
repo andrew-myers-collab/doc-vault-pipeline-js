@@ -1,0 +1,131 @@
+{
+  "documents": {
+    "engineering/big_log.txt": {
+      "output": "engineering/big_log.txt.md",
+      "tags": [],
+      "links": [],
+      "backlinks": []
+    },
+    "engineering/deploy_runbook.docx": {
+      "output": "engineering/deploy_runbook.docx.md",
+      "tags": [],
+      "links": [],
+      "backlinks": [
+        "engineering/thread.eml"
+      ]
+    },
+    "engineering/design_review.docx": {
+      "output": "engineering/design_review.docx.md",
+      "tags": [],
+      "links": [
+        {
+          "kind": "external",
+          "target": "https://wiki.example.test/demo-1002",
+          "resolved": null
+        }
+      ],
+      "backlinks": []
+    },
+    "engineering/handoff.eml": {
+      "output": "engineering/handoff.eml.md",
+      "tags": [],
+      "links": [],
+      "backlinks": []
+    },
+    "engineering/kickoff.pptx": {
+      "output": "engineering/kickoff.pptx.md",
+      "tags": [],
+      "links": [],
+      "backlinks": []
+    },
+    "engineering/legacy_notes.txt": {
+      "output": "engineering/legacy_notes.txt.md",
+      "tags": [
+        "vendor-review"
+      ],
+      "links": [
+        {
+          "kind": "internal",
+          "target": "thread.eml",
+          "resolved": "engineering/thread.eml"
+        },
+        {
+          "kind": "broken",
+          "target": "missing_page",
+          "resolved": null,
+          "reason": "not found"
+        }
+      ],
+      "backlinks": []
+    },
+    "engineering/notes.txt": {
+      "output": "engineering/notes.txt.md",
+      "tags": [],
+      "links": [],
+      "backlinks": []
+    },
+    "engineering/review_deck.pptx": {
+      "output": "engineering/review_deck.pptx.md",
+      "tags": [],
+      "links": [],
+      "backlinks": []
+    },
+    "engineering/status.html": {
+      "output": "engineering/status.html.md",
+      "tags": [],
+      "links": [],
+      "backlinks": []
+    },
+    "engineering/thread.eml": {
+      "output": "engineering/thread.eml.md",
+      "tags": [
+        "q1-planning",
+        "vendor-review"
+      ],
+      "links": [
+        {
+          "kind": "internal",
+          "target": "../finance/budget.xlsx",
+          "resolved": "finance/budget.xlsx"
+        },
+        {
+          "kind": "internal",
+          "target": "deploy_runbook.docx",
+          "resolved": "engineering/deploy_runbook.docx"
+        }
+      ],
+      "backlinks": [
+        "engineering/legacy_notes.txt"
+      ]
+    },
+    "finance/budget.xlsx": {
+      "output": "finance/budget.xlsx.md",
+      "tags": [],
+      "links": [],
+      "backlinks": [
+        "engineering/thread.eml"
+      ]
+    },
+    "finance/forecast.xlsx": {
+      "output": "finance/forecast.xlsx.md",
+      "tags": [],
+      "links": [],
+      "backlinks": []
+    },
+    "finance/vendors.csv": {
+      "output": "finance/vendors.csv.md",
+      "tags": [],
+      "links": [],
+      "backlinks": []
+    }
+  },
+  "tags": {
+    "q1-planning": [
+      "engineering/thread.eml"
+    ],
+    "vendor-review": [
+      "engineering/legacy_notes.txt",
+      "engineering/thread.eml"
+    ]
+  }
+}

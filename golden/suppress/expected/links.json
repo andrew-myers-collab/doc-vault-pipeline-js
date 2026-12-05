@@ -1,0 +1,23 @@
+{
+  "documents": {
+    "notes/inline.txt": {
+      "output": "notes/inline.txt.md",
+      "tags": [],
+      "links": [],
+      "backlinks": []
+    },
+    "notes/known.txt": {
+      "output": "notes/known.txt.md",
+      "tags": [],
+      "links": [],
+      "backlinks": []
+    },
+    "notes/long.txt": {
+      "output": "notes/long.txt.md",
+      "tags": [],
+      "links": [],
+      "backlinks": []
+    }
+  },
+  "tags": {}
+}

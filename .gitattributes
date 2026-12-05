@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.docx binary
+*.xlsx binary
+*.pptx binary
+*.bin binary
+*.png binary
+*.doc binary
+# Golden and sample inputs keep their exact bytes, because the vault front matter holds their SHA-256.
+golden/**/input/** -text
+samples/** -text

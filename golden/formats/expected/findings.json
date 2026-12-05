@@ -1,0 +1,73 @@
+{
+  "converted": [
+    {
+      "source": "data/bom.txt",
+      "outputs": 1
+    },
+    {
+      "source": "data/date1904.xlsx",
+      "outputs": 1
+    },
+    {
+      "source": "data/empty.txt",
+      "outputs": 1
+    },
+    {
+      "source": "data/formats.xlsx",
+      "outputs": 1
+    },
+    {
+      "source": "data/page.html",
+      "outputs": 1
+    },
+    {
+      "source": "data/quotes.csv",
+      "outputs": 1
+    },
+    {
+      "source": "docs/deck.pptx",
+      "outputs": 1
+    },
+    {
+      "source": "docs/merged.docx",
+      "outputs": 3
+    },
+    {
+      "source": "mail/alt.eml",
+      "outputs": 1
+    },
+    {
+      "source": "mail/attach.eml",
+      "outputs": 1
+    },
+    {
+      "source": "mail/html_only.eml",
+      "outputs": 1
+    }
+  ],
+  "skipped": [
+    "data/old.doc",
+    "data/photo.png",
+    "data/~$lock.docx"
+  ],
+  "errors": [
+    {
+      "file": "data/bomb.docx",
+      "error": "ZipBombError: entry word/big.bin has compression ratio 1026:1, limit 200:1"
+    },
+    {
+      "file": "data/broken.docx",
+      "error": "BadZipFile: File is not a zip file"
+    },
+    {
+      "file": "data/nodoc.docx",
+      "error": "KeyError: \"There is no item named 'word/document.xml' in the archive\""
+    }
+  ],
+  "findings": [],
+  "unchanged": [],
+  "removed": [],
+  "suppressed": [],
+  "baseline_stale": 0,
+  "baseline_expired": []
+}

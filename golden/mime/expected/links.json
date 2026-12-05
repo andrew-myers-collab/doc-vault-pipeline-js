@@ -1,0 +1,35 @@
+{
+  "documents": {
+    "b64body.eml": {
+      "output": "b64body.eml.md",
+      "tags": [],
+      "links": [],
+      "backlinks": []
+    },
+    "headers.eml": {
+      "output": "headers.eml.md",
+      "tags": [],
+      "links": [],
+      "backlinks": []
+    },
+    "nested.eml": {
+      "output": "nested.eml.md",
+      "tags": [],
+      "links": [],
+      "backlinks": []
+    },
+    "nosubject.eml": {
+      "output": "nosubject.eml.md",
+      "tags": [],
+      "links": [],
+      "backlinks": []
+    },
+    "related.eml": {
+      "output": "related.eml.md",
+      "tags": [],
+      "links": [],
+      "backlinks": []
+    }
+  },
+  "tags": {}
+}

@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json.schemastore.org/sarif-2.1.0.json",
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "docvault",
+          "rules": [
+            {
+              "id": "bearer_token",
+              "shortDescription": {
+                "text": "Plaintext secret: bearer_token"
+              }
+            },
+            {
+              "id": "cloud_access_key",
+              "shortDescription": {
+                "text": "Plaintext secret: cloud_access_key"
+              }
+            },
+            {
+              "id": "connection_password",
+              "shortDescription": {
+                "text": "Plaintext secret: connection_password"
+              }
+            },
+            {
+              "id": "high_entropy",
+              "shortDescription": {
+                "text": "Plaintext secret: high_entropy"
+              }
+            },
+            {
+              "id": "private_key",
+              "shortDescription": {
+                "text": "Plaintext secret: private_key"
+              }
+            }
+          ]
+        }
+      },
+      "invocations": [
+        {
+          "executionSuccessful": false,
+          "toolExecutionNotifications": [
+            {
+              "level": "error",
+              "message": {
+                "text": "data/bomb.docx: ZipBombError: entry word/big.bin has compression ratio 1026:1, limit 200:1"
+              }
+            },
+            {
+              "level": "error",
+              "message": {
+                "text": "data/broken.docx: BadZipFile: File is not a zip file"
+              }
+            },
+            {
+              "level": "error",
+              "message": {
+                "text": "data/nodoc.docx: KeyError: \"There is no item named 'word/document.xml' in the archive\""
+              }
+            }
+          ]
+        }
+      ],
+      "results": []
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "findings": [
+    {"fingerprint": "650c3735bf4ba81a", "source": "engineering/deploy_runbook.docx", "kind": "cloud_access_key", "until": "2026-01-01"},
+    {"fingerprint": "7ae9047a4b00d826", "source": "engineering/deploy_runbook.docx", "kind": "connection_password", "until": "2027-01-01"},
+    {"fingerprint": "e01096ba03f0004d", "source": "engineering/kickoff.pptx", "kind": "high_entropy"},
+    {"fingerprint": "deadbeefdeadbeef", "source": "old/removed.txt", "kind": "high_entropy"}
+  ]
+}

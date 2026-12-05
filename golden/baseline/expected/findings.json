@@ -1,0 +1,126 @@
+{
+  "converted": [
+    {
+      "source": "engineering/big_log.txt",
+      "outputs": 4
+    },
+    {
+      "source": "engineering/deploy_runbook.docx",
+      "outputs": 1
+    },
+    {
+      "source": "engineering/design_review.docx",
+      "outputs": 1
+    },
+    {
+      "source": "engineering/handoff.eml",
+      "outputs": 1
+    },
+    {
+      "source": "engineering/kickoff.pptx",
+      "outputs": 1
+    },
+    {
+      "source": "engineering/legacy_notes.txt",
+      "outputs": 1
+    },
+    {
+      "source": "engineering/notes.txt",
+      "outputs": 1
+    },
+    {
+      "source": "engineering/review_deck.pptx",
+      "outputs": 1
+    },
+    {
+      "source": "engineering/status.html",
+      "outputs": 1
+    },
+    {
+      "source": "engineering/thread.eml",
+      "outputs": 1
+    },
+    {
+      "source": "finance/budget.xlsx",
+      "outputs": 1
+    },
+    {
+      "source": "finance/forecast.xlsx",
+      "outputs": 1
+    },
+    {
+      "source": "finance/vendors.csv",
+      "outputs": 1
+    }
+  ],
+  "skipped": [
+    "engineering/image.bin"
+  ],
+  "errors": [],
+  "findings": [
+    {
+      "kind": "cloud_access_key",
+      "line": 15,
+      "preview": "Service account key: AKIA[REDACTED:20]",
+      "fingerprint": "650c3735bf4ba81a",
+      "file": "engineering/deploy_runbook.docx.md",
+      "source": "engineering/deploy_runbook.docx"
+    },
+    {
+      "kind": "private_key",
+      "line": 10,
+      "preview": "[REDACTED PRIVATE KEY BLOCK]",
+      "fingerprint": "2745bd0d06191dcb",
+      "file": "engineering/notes.txt.md",
+      "source": "engineering/notes.txt"
+    },
+    {
+      "kind": "bearer_token",
+      "line": 18,
+      "preview": "| api_token | Bearer eyJh[REDACTED:59] |",
+      "fingerprint": "9f7b5dc8a946d205",
+      "file": "finance/budget.xlsx.md",
+      "source": "finance/budget.xlsx"
+    }
+  ],
+  "unchanged": [],
+  "removed": [],
+  "suppressed": [
+    {
+      "kind": "connection_password",
+      "line": 17,
+      "preview": "Connection: Server=db.example.test;Database=demo;User Id=demo_user;Password=Dem0[REDACTED:13]",
+      "fingerprint": "7ae9047a4b00d826",
+      "file": "engineering/deploy_runbook.docx.md",
+      "source": "engineering/deploy_runbook.docx",
+      "reason": "baseline"
+    },
+    {
+      "kind": "high_entropy",
+      "line": 14,
+      "preview": "- Shared secret: q8Zk[REDACTED:31]",
+      "fingerprint": "e01096ba03f0004d",
+      "file": "engineering/kickoff.pptx.md",
+      "source": "engineering/kickoff.pptx",
+      "reason": "baseline"
+    },
+    {
+      "kind": "cloud_access_key",
+      "line": 8,
+      "preview": "Legacy key, already rotated: AKIA[REDACTED:20]  docvault:ignore",
+      "fingerprint": "efd040bd872b5d01",
+      "file": "engineering/legacy_notes.txt.md",
+      "source": "engineering/legacy_notes.txt",
+      "reason": "inline"
+    }
+  ],
+  "baseline_stale": 1,
+  "baseline_expired": [
+    {
+      "fingerprint": "650c3735bf4ba81a",
+      "source": "engineering/deploy_runbook.docx",
+      "kind": "cloud_access_key",
+      "until": "2026-01-01"
+    }
+  ]
+}

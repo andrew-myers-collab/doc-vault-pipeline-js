@@ -1,0 +1,19 @@
+{
+  "args": [
+    "--max-chars",
+    "300",
+    "--skip-ext",
+    ".doc",
+    "--xlsx-formulas",
+    "--eml-attachments",
+    "--sarif",
+    "{out}/findings.sarif"
+  ],
+  "exit": 1,
+  "stdout": [
+    "Converted 11 files, skipped 3, errors 3, findings 0",
+    "  ERROR data/bomb.docx: ZipBombError: entry word/big.bin has compression ratio 1026:1, limit 200:1",
+    "  ERROR data/broken.docx: BadZipFile: File is not a zip file",
+    "  ERROR data/nodoc.docx: KeyError: \"There is no item named 'word/document.xml' in the archive\""
+  ]
+}

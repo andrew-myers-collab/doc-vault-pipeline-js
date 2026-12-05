@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json.schemastore.org/sarif-2.1.0.json",
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "docvault",
+          "rules": [
+            {
+              "id": "bearer_token",
+              "shortDescription": {
+                "text": "Plaintext secret: bearer_token"
+              }
+            },
+            {
+              "id": "cloud_access_key",
+              "shortDescription": {
+                "text": "Plaintext secret: cloud_access_key"
+              }
+            },
+            {
+              "id": "connection_password",
+              "shortDescription": {
+                "text": "Plaintext secret: connection_password"
+              }
+            },
+            {
+              "id": "high_entropy",
+              "shortDescription": {
+                "text": "Plaintext secret: high_entropy"
+              }
+            },
+            {
+              "id": "private_key",
+              "shortDescription": {
+                "text": "Plaintext secret: private_key"
+              }
+            }
+          ]
+        }
+      },
+      "invocations": [
+        {
+          "executionSuccessful": true,
+          "toolExecutionNotifications": []
+        }
+      ],
+      "results": []
+    }
+  ]
+}

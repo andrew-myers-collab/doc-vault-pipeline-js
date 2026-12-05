@@ -1,0 +1,11 @@
+{
+  "name": "doc-vault-pipeline-js",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "node --test",
+    "demo": "node bin/cli.js demo"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

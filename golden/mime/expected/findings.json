@@ -1,0 +1,32 @@
+{
+  "converted": [
+    {
+      "source": "b64body.eml",
+      "outputs": 1
+    },
+    {
+      "source": "headers.eml",
+      "outputs": 1
+    },
+    {
+      "source": "nested.eml",
+      "outputs": 1
+    },
+    {
+      "source": "nosubject.eml",
+      "outputs": 1
+    },
+    {
+      "source": "related.eml",
+      "outputs": 1
+    }
+  ],
+  "skipped": [],
+  "errors": [],
+  "findings": [],
+  "unchanged": [],
+  "removed": [],
+  "suppressed": [],
+  "baseline_stale": 0,
+  "baseline_expired": []
+}

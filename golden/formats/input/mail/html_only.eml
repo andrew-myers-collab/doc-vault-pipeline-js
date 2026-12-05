@@ -1,0 +1,11 @@
+Subject: =?utf-8?q?Caf=C3=A9_menu?=
+From: A <a@example.test>
+To: b@example.test,
+ c@example.test
+Cc: d@example.test
+Date: Tue, 03 Mar 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<html><body><h1>Menu</h1><p>Caf=C3=A9 =E2=82=AC5 <a href=3D"https://m.example.test/x">site</a></p></body></html>

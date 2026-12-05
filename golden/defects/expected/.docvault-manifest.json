@@ -1,0 +1,215 @@
+{
+ "version": 1,
+ "settings": {
+  "max_chars": 8000,
+  "formulas": true,
+  "attachments": true
+ },
+ "entries": {
+  "engineering/big_log.txt": {
+   "sha256": "a01fda58b3eb83fbc2886ac8d5a76739251ef44c55c8374d6cab7ffc60a6e3de",
+   "outputs": [
+    "engineering/big_log.txt.md",
+    "engineering/big_log.txt.parts/big_log.txt.part01.md",
+    "engineering/big_log.txt.parts/big_log.txt.part02.md",
+    "engineering/big_log.txt.parts/big_log.txt.part03.md",
+    "engineering/big_log.txt.parts/big_log.txt.part04.md",
+    "engineering/big_log.txt.parts/big_log.txt.part05.md",
+    "engineering/big_log.txt.parts/big_log.txt.part06.md"
+   ],
+   "findings": [],
+   "links": [],
+   "tags": []
+  },
+  "engineering/deploy_runbook.docx": {
+   "sha256": "abcbce21ebe85c4dd3185cf41cd863b7c7df581d48f72bc26e0d4eebb5a9c051",
+   "outputs": [
+    "engineering/deploy_runbook.docx.md"
+   ],
+   "findings": [
+    {
+     "kind": "cloud_access_key",
+     "line": 15,
+     "preview": "Service account key: AKIA[REDACTED:20]",
+     "fingerprint": "650c3735bf4ba81a",
+     "file": "engineering/deploy_runbook.docx.md",
+     "source": "engineering/deploy_runbook.docx"
+    },
+    {
+     "kind": "connection_password",
+     "line": 17,
+     "preview": "Connection: Server=db.example.test;Database=demo;User Id=demo_user;Password=Dem0[REDACTED:13]",
+     "fingerprint": "7ae9047a4b00d826",
+     "file": "engineering/deploy_runbook.docx.md",
+     "source": "engineering/deploy_runbook.docx"
+    }
+   ],
+   "links": [],
+   "tags": []
+  },
+  "engineering/design_review.docx": {
+   "sha256": "8be60455f62f30d8bd2572b01b497c18a07566b0164115970298fd47bf742fa5",
+   "outputs": [
+    "engineering/design_review.docx.md"
+   ],
+   "findings": [],
+   "links": [
+    {
+     "kind": "external",
+     "target": "https://wiki.example.test/demo-1002"
+    }
+   ],
+   "tags": []
+  },
+  "engineering/handoff.eml": {
+   "sha256": "495790d7c8ae964b14179d66e6bf80460d7b94fc1d78693e7276d6e5de256732",
+   "outputs": [
+    "engineering/handoff.eml.md"
+   ],
+   "findings": [],
+   "links": [],
+   "tags": []
+  },
+  "engineering/kickoff.pptx": {
+   "sha256": "dd112a78e1e3eb0ed2d4ad86ac345f453681cdf50bb36ef24a311530c8b3266e",
+   "outputs": [
+    "engineering/kickoff.pptx.md"
+   ],
+   "findings": [
+    {
+     "kind": "high_entropy",
+     "line": 14,
+     "preview": "- Shared secret: q8Zk[REDACTED:31]",
+     "fingerprint": "e01096ba03f0004d",
+     "file": "engineering/kickoff.pptx.md",
+     "source": "engineering/kickoff.pptx"
+    }
+   ],
+   "links": [],
+   "tags": []
+  },
+  "engineering/legacy_notes.txt": {
+   "sha256": "8b673c1f5f6a6da2ccef995bf4fc35fdfff6e0959033d858da884fec2f2c08b1",
+   "outputs": [
+    "engineering/legacy_notes.txt.md"
+   ],
+   "findings": [
+    {
+     "kind": "cloud_access_key",
+     "line": 8,
+     "preview": "Legacy key, already rotated: AKIA[REDACTED:20]  docvault:ignore",
+     "fingerprint": "efd040bd872b5d01",
+     "file": "engineering/legacy_notes.txt.md",
+     "source": "engineering/legacy_notes.txt",
+     "inline": true
+    }
+   ],
+   "links": [
+    {
+     "kind": "wiki",
+     "target": "thread.eml"
+    },
+    {
+     "kind": "wiki",
+     "target": "missing_page"
+    }
+   ],
+   "tags": [
+    "vendor-review"
+   ]
+  },
+  "engineering/notes.txt": {
+   "sha256": "80c8674e9d5bca4d3c6a67ebd4ecfe983b2f2083c98b3f3ab7782fc4fc727022",
+   "outputs": [
+    "engineering/notes.txt.md"
+   ],
+   "findings": [
+    {
+     "kind": "private_key",
+     "line": 10,
+     "preview": "[REDACTED PRIVATE KEY BLOCK]",
+     "fingerprint": "2745bd0d06191dcb",
+     "file": "engineering/notes.txt.md",
+     "source": "engineering/notes.txt"
+    }
+   ],
+   "links": [],
+   "tags": []
+  },
+  "engineering/review_deck.pptx": {
+   "sha256": "6d8f5caffaf6d138ea8bada4972864a6d2c94ab5f0be0c8383b4fd47f27bd582",
+   "outputs": [
+    "engineering/review_deck.pptx.md"
+   ],
+   "findings": [],
+   "links": [],
+   "tags": []
+  },
+  "engineering/status.html": {
+   "sha256": "21db3918755483ee6d267c8511ac695c2b3e1f976f9c07d8f3d958eafefb2aa2",
+   "outputs": [
+    "engineering/status.html.md"
+   ],
+   "findings": [],
+   "links": [],
+   "tags": []
+  },
+  "engineering/thread.eml": {
+   "sha256": "d61f827a2b4e9299decd2eece159b558014b261c87b02211a0d850224537213d",
+   "outputs": [
+    "engineering/thread.eml.md"
+   ],
+   "findings": [],
+   "links": [
+    {
+     "kind": "md",
+     "target": "../finance/budget.xlsx"
+    },
+    {
+     "kind": "wiki",
+     "target": "deploy_runbook.docx"
+    }
+   ],
+   "tags": [
+    "q1-planning",
+    "vendor-review"
+   ]
+  },
+  "finance/budget.xlsx": {
+   "sha256": "eccd6202a677414effa4e1ea3a5fe39b947f913ee1e10fd76e0aa8091bde2f22",
+   "outputs": [
+    "finance/budget.xlsx.md"
+   ],
+   "findings": [
+    {
+     "kind": "bearer_token",
+     "line": 18,
+     "preview": "| api_token | Bearer eyJh[REDACTED:59] |",
+     "fingerprint": "9f7b5dc8a946d205",
+     "file": "finance/budget.xlsx.md",
+     "source": "finance/budget.xlsx"
+    }
+   ],
+   "links": [],
+   "tags": []
+  },
+  "finance/forecast.xlsx": {
+   "sha256": "292d52b6658382dc74e2c109720ce0bafe84e084bea98f3e5387df3a5802d767",
+   "outputs": [
+    "finance/forecast.xlsx.md"
+   ],
+   "findings": [],
+   "links": [],
+   "tags": []
+  },
+  "finance/vendors.csv": {
+   "sha256": "345953c6a975bd6165a52dec0b08d8b45c0e48293319937856e5a31f08e46424",
+   "outputs": [
+    "finance/vendors.csv.md"
+   ],
+   "findings": [],
+   "links": [],
+   "tags": []
+  }
+ }
+}

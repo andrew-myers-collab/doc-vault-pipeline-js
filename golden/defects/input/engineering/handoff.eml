@@ -1,0 +1,30 @@
+Subject: Pilot handoff
+From: ana@example.test
+To: team@example.test
+Date: Mon, 02 Mar 2026 09:30:00 +0000
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============3424129941166271013=="
+
+--===============3424129941166271013==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+The pilot list is attached.
+
+--===============3424129941166271013==
+Content-Type: application/octet-stream
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="pilot.csv"
+MIME-Version: 1.0
+
+c2l0ZSx1bml0cwpOb3J0aCwxMgpTb3V0aCw4Cg==
+
+--===============3424129941166271013==
+Content-Type: application/octet-stream
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="photo.png"
+MIME-Version: 1.0
+
+iVBORwAB
+
+--===============3424129941166271013==--

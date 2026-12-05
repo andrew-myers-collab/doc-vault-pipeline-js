@@ -1,0 +1,84 @@
+{
+ "version": 1,
+ "settings": {
+  "max_chars": 8000,
+  "formulas": true,
+  "attachments": true
+ },
+ "entries": {
+  "engineering/big_log.txt": {
+   "sha256": "a01fda58b3eb83fbc2886ac8d5a76739251ef44c55c8374d6cab7ffc60a6e3de",
+   "outputs": [
+    "engineering/big_log.txt.md",
+    "engineering/big_log.txt.parts/big_log.txt.part01.md",
+    "engineering/big_log.txt.parts/big_log.txt.part02.md",
+    "engineering/big_log.txt.parts/big_log.txt.part03.md",
+    "engineering/big_log.txt.parts/big_log.txt.part04.md",
+    "engineering/big_log.txt.parts/big_log.txt.part05.md",
+    "engineering/big_log.txt.parts/big_log.txt.part06.md"
+   ],
+   "findings": [],
+   "links": [],
+   "tags": []
+  },
+  "engineering/design_review.docx": {
+   "sha256": "8be60455f62f30d8bd2572b01b497c18a07566b0164115970298fd47bf742fa5",
+   "outputs": [
+    "engineering/design_review.docx.md"
+   ],
+   "findings": [],
+   "links": [
+    {
+     "kind": "external",
+     "target": "https://wiki.example.test/demo-1002"
+    }
+   ],
+   "tags": []
+  },
+  "engineering/handoff.eml": {
+   "sha256": "495790d7c8ae964b14179d66e6bf80460d7b94fc1d78693e7276d6e5de256732",
+   "outputs": [
+    "engineering/handoff.eml.md"
+   ],
+   "findings": [],
+   "links": [],
+   "tags": []
+  },
+  "engineering/review_deck.pptx": {
+   "sha256": "6d8f5caffaf6d138ea8bada4972864a6d2c94ab5f0be0c8383b4fd47f27bd582",
+   "outputs": [
+    "engineering/review_deck.pptx.md"
+   ],
+   "findings": [],
+   "links": [],
+   "tags": []
+  },
+  "engineering/status.html": {
+   "sha256": "21db3918755483ee6d267c8511ac695c2b3e1f976f9c07d8f3d958eafefb2aa2",
+   "outputs": [
+    "engineering/status.html.md"
+   ],
+   "findings": [],
+   "links": [],
+   "tags": []
+  },
+  "finance/forecast.xlsx": {
+   "sha256": "292d52b6658382dc74e2c109720ce0bafe84e084bea98f3e5387df3a5802d767",
+   "outputs": [
+    "finance/forecast.xlsx.md"
+   ],
+   "findings": [],
+   "links": [],
+   "tags": []
+  },
+  "finance/vendors.csv": {
+   "sha256": "345953c6a975bd6165a52dec0b08d8b45c0e48293319937856e5a31f08e46424",
+   "outputs": [
+    "finance/vendors.csv.md"
+   ],
+   "findings": [],
+   "links": [],
+   "tags": []
+  }
+ }
+}

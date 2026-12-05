@@ -1,0 +1,9 @@
+Rotated key AKIAIOSFODNN7EXAMPLE docvault:ignore
+docvault:ignore-next-line
+Next line key ASIAABCDEFGHIJKLMNOP
+Kind only q8Zk2Lw9Xv3Rt7Yb1Nm5Hc4Jd6Fg0Sp docvault:ignore[high_entropy]
+Wrong kind AKIAZZZZZZZZZZZZZZZZ docvault:ignore[bearer_token]
+Ticket DEMO-KEY-AB12CD34 and DEMO-KEY-ZZ99YY88
+url postgres://demo_user:S3cretPass@db.example.test/app and pwd=hunter22; password = Pa55word
+Google AIzaSyA1234567890abcdefghijklmnopqrstuv end
+AccountKey=AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==

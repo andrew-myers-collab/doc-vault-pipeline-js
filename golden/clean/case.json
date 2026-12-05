@@ -1,0 +1,15 @@
+{
+  "args": [
+    "--max-chars",
+    "8000",
+    "--incremental",
+    "--xlsx-formulas",
+    "--eml-attachments",
+    "--sarif",
+    "{out}/findings.sarif"
+  ],
+  "exit": 0,
+  "stdout": [
+    "Converted 7 files, skipped 0, errors 0, findings 0"
+  ]
+}

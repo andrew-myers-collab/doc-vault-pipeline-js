@@ -1,0 +1,53 @@
+{
+  "documents": {
+    "engineering/big_log.txt": {
+      "output": "engineering/big_log.txt.md",
+      "tags": [],
+      "links": [],
+      "backlinks": []
+    },
+    "engineering/design_review.docx": {
+      "output": "engineering/design_review.docx.md",
+      "tags": [],
+      "links": [
+        {
+          "kind": "external",
+          "target": "https://wiki.example.test/demo-1002",
+          "resolved": null
+        }
+      ],
+      "backlinks": []
+    },
+    "engineering/handoff.eml": {
+      "output": "engineering/handoff.eml.md",
+      "tags": [],
+      "links": [],
+      "backlinks": []
+    },
+    "engineering/review_deck.pptx": {
+      "output": "engineering/review_deck.pptx.md",
+      "tags": [],
+      "links": [],
+      "backlinks": []
+    },
+    "engineering/status.html": {
+      "output": "engineering/status.html.md",
+      "tags": [],
+      "links": [],
+      "backlinks": []
+    },
+    "finance/forecast.xlsx": {
+      "output": "finance/forecast.xlsx.md",
+      "tags": [],
+      "links": [],
+      "backlinks": []
+    },
+    "finance/vendors.csv": {
+      "output": "finance/vendors.csv.md",
+      "tags": [],
+      "links": [],
+      "backlinks": []
+    }
+  },
+  "tags": {}
+}

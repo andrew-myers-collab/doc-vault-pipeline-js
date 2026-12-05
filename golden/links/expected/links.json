@@ -1,0 +1,228 @@
+{
+  "documents": {
+    "a/index.txt": {
+      "output": "a/index.txt.md",
+      "tags": [
+        "alpha",
+        "beta/gamma",
+        "heading-not-tag",
+        "q1-planning",
+        "team/ops",
+        "x_y"
+      ],
+      "links": [
+        {
+          "kind": "internal",
+          "target": "page.txt",
+          "resolved": "a/page.txt"
+        },
+        {
+          "kind": "internal",
+          "target": "../b/page.txt",
+          "resolved": "b/page.txt"
+        },
+        {
+          "kind": "internal",
+          "target": "/docs/guide.html",
+          "resolved": "docs/guide.html"
+        },
+        {
+          "kind": "broken",
+          "target": "my file.txt",
+          "resolved": null,
+          "reason": "not found"
+        },
+        {
+          "kind": "broken",
+          "target": "notes.md",
+          "resolved": null,
+          "reason": "not found"
+        },
+        {
+          "kind": "external",
+          "target": "https://Host.Example.test:8443/path/x",
+          "resolved": null
+        },
+        {
+          "kind": "external",
+          "target": "mailto:ana@example.test",
+          "resolved": null
+        },
+        {
+          "kind": "broken",
+          "target": "![alt](pic.png",
+          "resolved": null,
+          "reason": "not found"
+        },
+        {
+          "kind": "broken",
+          "target": "pic.png",
+          "resolved": null,
+          "reason": "not found"
+        },
+        {
+          "kind": "broken",
+          "target": "nowhere.txt",
+          "resolved": null,
+          "reason": "not found"
+        },
+        {
+          "kind": "internal",
+          "target": "index.txt",
+          "resolved": "a/index.txt"
+        },
+        {
+          "kind": "broken",
+          "target": "page",
+          "resolved": null,
+          "reason": "ambiguous"
+        },
+        {
+          "kind": "broken",
+          "target": "page.txt",
+          "resolved": null,
+          "reason": "ambiguous"
+        },
+        {
+          "kind": "broken",
+          "target": "b/page",
+          "resolved": null,
+          "reason": "not found"
+        },
+        {
+          "kind": "internal",
+          "target": "guide",
+          "resolved": "docs/guide.html"
+        },
+        {
+          "kind": "internal",
+          "target": "Guide.html",
+          "resolved": "docs/guide.html"
+        },
+        {
+          "kind": "broken",
+          "target": "nothing",
+          "resolved": null,
+          "reason": "not found"
+        },
+        {
+          "kind": "broken",
+          "target": "a/index",
+          "resolved": null,
+          "reason": "not found"
+        },
+        {
+          "kind": "internal",
+          "target": "index",
+          "resolved": "a/index.txt"
+        }
+      ],
+      "backlinks": [
+        "a/page.txt",
+        "docs/guide.html"
+      ]
+    },
+    "a/page.txt": {
+      "output": "a/page.txt.md",
+      "tags": [
+        "alpha"
+      ],
+      "links": [
+        {
+          "kind": "internal",
+          "target": "index.txt",
+          "resolved": "a/index.txt"
+        }
+      ],
+      "backlinks": [
+        "a/index.txt",
+        "b/page.txt"
+      ]
+    },
+    "b/page.txt": {
+      "output": "b/page.txt.md",
+      "tags": [],
+      "links": [
+        {
+          "kind": "internal",
+          "target": "../a/page.txt",
+          "resolved": "a/page.txt"
+        },
+        {
+          "kind": "broken",
+          "target": "page",
+          "resolved": null,
+          "reason": "ambiguous"
+        }
+      ],
+      "backlinks": [
+        "a/index.txt"
+      ]
+    },
+    "docs/caf\u00e9 \u00fcber.txt": {
+      "output": "docs/caf\u00e9 \u00fcber.txt.md",
+      "tags": [
+        "caf\u00e9",
+        "emoji"
+      ],
+      "links": [
+        {
+          "kind": "internal",
+          "target": "caf\u00e9 \u00fcber",
+          "resolved": "docs/caf\u00e9 \u00fcber.txt"
+        }
+      ],
+      "backlinks": []
+    },
+    "docs/guide.html": {
+      "output": "docs/guide.html.md",
+      "tags": [
+        "beta/gamma"
+      ],
+      "links": [
+        {
+          "kind": "internal",
+          "target": "../a/index.txt",
+          "resolved": "a/index.txt"
+        }
+      ],
+      "backlinks": [
+        "a/index.txt"
+      ]
+    },
+    "docs/notes.txt": {
+      "output": "docs/notes.txt.md",
+      "tags": [],
+      "links": [],
+      "backlinks": []
+    }
+  },
+  "tags": {
+    "alpha": [
+      "a/index.txt",
+      "a/page.txt"
+    ],
+    "beta/gamma": [
+      "a/index.txt",
+      "docs/guide.html"
+    ],
+    "caf\u00e9": [
+      "docs/caf\u00e9 \u00fcber.txt"
+    ],
+    "emoji": [
+      "docs/caf\u00e9 \u00fcber.txt"
+    ],
+    "heading-not-tag": [
+      "a/index.txt"
+    ],
+    "q1-planning": [
+      "a/index.txt"
+    ],
+    "team/ops": [
+      "a/index.txt"
+    ],
+    "x_y": [
+      "a/index.txt"
+    ]
+  }
+}

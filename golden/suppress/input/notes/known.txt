@@ -1,0 +1,3 @@
+Baseline key AKIAKNOWNKNOWNKNOWN1 here
+Expired baseline key AKIAEXPIREDEXPIRED12 there
+Non-ASCII café password=paééword1

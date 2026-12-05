@@ -1,0 +1,95 @@
+{
+  "documents": {
+    "data/bom.txt": {
+      "output": "data/bom.txt.md",
+      "tags": [],
+      "links": [],
+      "backlinks": []
+    },
+    "data/date1904.xlsx": {
+      "output": "data/date1904.xlsx.md",
+      "tags": [],
+      "links": [],
+      "backlinks": []
+    },
+    "data/empty.txt": {
+      "output": "data/empty.txt.md",
+      "tags": [],
+      "links": [],
+      "backlinks": []
+    },
+    "data/formats.xlsx": {
+      "output": "data/formats.xlsx.md",
+      "tags": [],
+      "links": [],
+      "backlinks": []
+    },
+    "data/page.html": {
+      "output": "data/page.html.md",
+      "tags": [],
+      "links": [
+        {
+          "kind": "external",
+          "target": "https://x.example.test/p",
+          "resolved": null
+        },
+        {
+          "kind": "broken",
+          "target": "rel/doc.md",
+          "resolved": null,
+          "reason": "not found"
+        }
+      ],
+      "backlinks": []
+    },
+    "data/quotes.csv": {
+      "output": "data/quotes.csv.md",
+      "tags": [],
+      "links": [],
+      "backlinks": []
+    },
+    "docs/deck.pptx": {
+      "output": "docs/deck.pptx.md",
+      "tags": [],
+      "links": [],
+      "backlinks": []
+    },
+    "docs/merged.docx": {
+      "output": "docs/merged.docx.md",
+      "tags": [],
+      "links": [
+        {
+          "kind": "external",
+          "target": "https://example.test/a%20b%28c%29",
+          "resolved": null
+        }
+      ],
+      "backlinks": []
+    },
+    "mail/alt.eml": {
+      "output": "mail/alt.eml.md",
+      "tags": [],
+      "links": [],
+      "backlinks": []
+    },
+    "mail/attach.eml": {
+      "output": "mail/attach.eml.md",
+      "tags": [],
+      "links": [],
+      "backlinks": []
+    },
+    "mail/html_only.eml": {
+      "output": "mail/html_only.eml.md",
+      "tags": [],
+      "links": [
+        {
+          "kind": "external",
+          "target": "https://m.example.test/x",
+          "resolved": null
+        }
+      ],
+      "backlinks": []
+    }
+  },
+  "tags": {}
+}

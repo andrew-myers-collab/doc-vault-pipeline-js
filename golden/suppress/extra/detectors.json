@@ -1,0 +1,1 @@
+{"detectors": [{"name": "ticket_key", "pattern": "DEMO-KEY-[A-Z0-9]{8}", "severity": "error"}, {"name": "grouped", "pattern": "Kind only (\\w+)", "severity": "note"}], "disable": ["high_entropy"]}

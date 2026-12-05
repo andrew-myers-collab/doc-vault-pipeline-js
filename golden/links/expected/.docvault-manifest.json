@@ -1,0 +1,177 @@
+{
+ "version": 1,
+ "settings": {
+  "max_chars": 8000
+ },
+ "entries": {
+  "a/index.txt": {
+   "sha256": "68fbea9d958509c4f13d25a865ee7ac1ff603933503cd2421bb94b56e4ce9bcd",
+   "outputs": [
+    "a/index.txt.md"
+   ],
+   "findings": [],
+   "links": [
+    {
+     "kind": "md",
+     "target": "page.txt"
+    },
+    {
+     "kind": "md",
+     "target": "../b/page.txt"
+    },
+    {
+     "kind": "md",
+     "target": "/docs/guide.html"
+    },
+    {
+     "kind": "md",
+     "target": "my file.txt"
+    },
+    {
+     "kind": "md",
+     "target": "notes.md"
+    },
+    {
+     "kind": "external",
+     "target": "https://Host.Example.test:8443/path/x"
+    },
+    {
+     "kind": "external",
+     "target": "mailto:ana@example.test"
+    },
+    {
+     "kind": "md",
+     "target": "![alt](pic.png"
+    },
+    {
+     "kind": "md",
+     "target": "pic.png"
+    },
+    {
+     "kind": "md",
+     "target": "nowhere.txt"
+    },
+    {
+     "kind": "md",
+     "target": "index.txt"
+    },
+    {
+     "kind": "wiki",
+     "target": "page"
+    },
+    {
+     "kind": "wiki",
+     "target": "page.txt"
+    },
+    {
+     "kind": "wiki",
+     "target": "b/page"
+    },
+    {
+     "kind": "wiki",
+     "target": "guide"
+    },
+    {
+     "kind": "wiki",
+     "target": "Guide.html"
+    },
+    {
+     "kind": "wiki",
+     "target": "nothing"
+    },
+    {
+     "kind": "wiki",
+     "target": "a/index"
+    },
+    {
+     "kind": "wiki",
+     "target": "index"
+    }
+   ],
+   "tags": [
+    "alpha",
+    "beta/gamma",
+    "heading-not-tag",
+    "q1-planning",
+    "team/ops",
+    "x_y"
+   ]
+  },
+  "a/page.txt": {
+   "sha256": "dd017171f1ddf45001d5f981a502a1c7b61416d2d298d599d70d882e2cd07146",
+   "outputs": [
+    "a/page.txt.md"
+   ],
+   "findings": [],
+   "links": [
+    {
+     "kind": "md",
+     "target": "index.txt"
+    }
+   ],
+   "tags": [
+    "alpha"
+   ]
+  },
+  "b/page.txt": {
+   "sha256": "56870255c13e53166fdff497763f28a34c0e51937158aa889916cace165c7231",
+   "outputs": [
+    "b/page.txt.md"
+   ],
+   "findings": [],
+   "links": [
+    {
+     "kind": "md",
+     "target": "../a/page.txt"
+    },
+    {
+     "kind": "wiki",
+     "target": "page"
+    }
+   ],
+   "tags": []
+  },
+  "docs/café über.txt": {
+   "sha256": "1bc508b240399c12e083759a5f2f644ce0fba0c60887b4631ee7ea5805a976f2",
+   "outputs": [
+    "docs/café über.txt.md"
+   ],
+   "findings": [],
+   "links": [
+    {
+     "kind": "wiki",
+     "target": "café über"
+    }
+   ],
+   "tags": [
+    "café",
+    "emoji"
+   ]
+  },
+  "docs/guide.html": {
+   "sha256": "5663402f1e5091e70ed27f2a74f5b7a4acf1fd0bf2c9f523af00d883980a3056",
+   "outputs": [
+    "docs/guide.html.md"
+   ],
+   "findings": [],
+   "links": [
+    {
+     "kind": "md",
+     "target": "../a/index.txt"
+    }
+   ],
+   "tags": [
+    "beta/gamma"
+   ]
+  },
+  "docs/notes.txt": {
+   "sha256": "d6394670ed5749068615a9395d409352736f275f2dc851d4ed26cc903c9e432f",
+   "outputs": [
+    "docs/notes.txt.md"
+   ],
+   "findings": [],
+   "links": [],
+   "tags": []
+  }
+ }
+}

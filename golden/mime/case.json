@@ -1,0 +1,9 @@
+{
+  "args": [
+    "--eml-attachments"
+  ],
+  "exit": 0,
+  "stdout": [
+    "Converted 5 files, skipped 0, errors 0, findings 0"
+  ]
+}

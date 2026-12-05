@@ -1,0 +1,185 @@
+{
+ "version": 1,
+ "settings": {
+  "max_chars": 500,
+  "detectors": {
+   "detectors": [
+    {
+     "name": "ticket_key",
+     "pattern": "DEMO-KEY-[A-Z0-9]{8}",
+     "severity": "error"
+    },
+    {
+     "name": "grouped",
+     "pattern": "Kind only (\\w+)",
+     "severity": "note"
+    }
+   ],
+   "disable": [
+    "high_entropy"
+   ]
+  }
+ },
+ "entries": {
+  "notes/inline.txt": {
+   "sha256": "5ff8e33573f79fb3eb824fc7f14cc924b96f5e9bc9876cddc85e7430e20c6ce2",
+   "outputs": [
+    "notes/inline.txt.md"
+   ],
+   "findings": [
+    {
+     "kind": "cloud_access_key",
+     "line": 7,
+     "preview": "Rotated key AKIA[REDACTED:20] docvault:ignore",
+     "fingerprint": "2b27ec76024ec765",
+     "file": "notes/inline.txt.md",
+     "source": "notes/inline.txt",
+     "inline": true
+    },
+    {
+     "kind": "cloud_access_key",
+     "line": 9,
+     "preview": "Next line key ASIA[REDACTED:20]",
+     "fingerprint": "566c8c1e8d09f886",
+     "file": "notes/inline.txt.md",
+     "source": "notes/inline.txt",
+     "inline": true
+    },
+    {
+     "kind": "grouped",
+     "line": 10,
+     "preview": "Kind only q8Zk[REDACTED:31] docvault:ignore[high_entropy]",
+     "fingerprint": "6816bcc96d5b5a1d",
+     "severity": "note",
+     "file": "notes/inline.txt.md",
+     "source": "notes/inline.txt"
+    },
+    {
+     "kind": "cloud_access_key",
+     "line": 11,
+     "preview": "Wrong kind AKIA[REDACTED:20] docvault:ignore[bearer_token]",
+     "fingerprint": "94a82f3dadbe4d50",
+     "file": "notes/inline.txt.md",
+     "source": "notes/inline.txt"
+    },
+    {
+     "kind": "ticket_key",
+     "line": 12,
+     "preview": "Ticket DEMO[REDACTED:17] and DEMO-KEY-ZZ99YY88",
+     "fingerprint": "e77d98117c05259b",
+     "severity": "error",
+     "file": "notes/inline.txt.md",
+     "source": "notes/inline.txt"
+    },
+    {
+     "kind": "ticket_key",
+     "line": 12,
+     "preview": "Ticket DEMO-KEY-AB12CD34 and DEMO[REDACTED:17]",
+     "fingerprint": "cb806f22714306c8",
+     "severity": "error",
+     "file": "notes/inline.txt.md",
+     "source": "notes/inline.txt"
+    },
+    {
+     "kind": "connection_password",
+     "line": 13,
+     "preview": "url postgres://demo_user:S3cretPass@db.example.test/app and pwd=hunt[REDACTED:8]; password = Pa55word",
+     "fingerprint": "7563bda2af5681a5",
+     "file": "notes/inline.txt.md",
+     "source": "notes/inline.txt"
+    },
+    {
+     "kind": "connection_password",
+     "line": 13,
+     "preview": "url postgres://demo_user:S3cretPass@db.example.test/app and pwd=hunter22; password = Pa55[REDACTED:8]",
+     "fingerprint": "8f2d7cb157180c6e",
+     "file": "notes/inline.txt.md",
+     "source": "notes/inline.txt"
+    },
+    {
+     "kind": "connection_password",
+     "line": 13,
+     "preview": "url postgres://demo_user:S3cr[REDACTED:10]@db.example.test/app and pwd=hunter22; password = Pa55word",
+     "fingerprint": "f1364199c92e7f40",
+     "file": "notes/inline.txt.md",
+     "source": "notes/inline.txt"
+    },
+    {
+     "kind": "cloud_access_key",
+     "line": 14,
+     "preview": "Google AIza[REDACTED:39] end",
+     "fingerprint": "db45a8dc8d084617",
+     "file": "notes/inline.txt.md",
+     "source": "notes/inline.txt"
+    },
+    {
+     "kind": "cloud_access_key",
+     "line": 15,
+     "preview": "AccountKey=AAAA[REDACTED:46]",
+     "fingerprint": "8d8c8d666fc432f4",
+     "file": "notes/inline.txt.md",
+     "source": "notes/inline.txt"
+    }
+   ],
+   "links": [],
+   "tags": []
+  },
+  "notes/known.txt": {
+   "sha256": "bcc5e61151096128f3a9ef05315ee870189f6e69f244f139df7b828d1cc2ced8",
+   "outputs": [
+    "notes/known.txt.md"
+   ],
+   "findings": [
+    {
+     "kind": "cloud_access_key",
+     "line": 7,
+     "preview": "Baseline key AKIA[REDACTED:20] here",
+     "fingerprint": "caef38e95d040c27",
+     "file": "notes/known.txt.md",
+     "source": "notes/known.txt"
+    },
+    {
+     "kind": "cloud_access_key",
+     "line": 8,
+     "preview": "Expired baseline key AKIA[REDACTED:20] there",
+     "fingerprint": "a802226d0e197b8f",
+     "file": "notes/known.txt.md",
+     "source": "notes/known.txt"
+    },
+    {
+     "kind": "connection_password",
+     "line": 9,
+     "preview": "Non-ASCII café password=paéé[REDACTED:9]",
+     "fingerprint": "60cd5c8563954c59",
+     "file": "notes/known.txt.md",
+     "source": "notes/known.txt"
+    }
+   ],
+   "links": [],
+   "tags": []
+  },
+  "notes/long.txt": {
+   "sha256": "8ea5adef80a77c2c4bb241af3e6aa49d21931e69ec4e2a538c9e5aeb7a8e6655",
+   "outputs": [
+    "notes/long.txt.md",
+    "notes/long.txt.parts/long.txt.part01.md",
+    "notes/long.txt.parts/long.txt.part02.md",
+    "notes/long.txt.parts/long.txt.part03.md",
+    "notes/long.txt.parts/long.txt.part04.md",
+    "notes/long.txt.parts/long.txt.part05.md"
+   ],
+   "findings": [
+    {
+     "kind": "cloud_access_key",
+     "line": 17,
+     "preview": "Tail key AKIA[REDACTED:20]",
+     "fingerprint": "06bf7278b35928e1",
+     "file": "notes/long.txt.parts/long.txt.part05.md",
+     "source": "notes/long.txt"
+    }
+   ],
+   "links": [],
+   "tags": []
+  }
+ }
+}

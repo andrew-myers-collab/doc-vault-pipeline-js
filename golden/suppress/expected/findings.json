@@ -1,0 +1,160 @@
+{
+  "converted": [
+    {
+      "source": "notes/inline.txt",
+      "outputs": 1
+    },
+    {
+      "source": "notes/known.txt",
+      "outputs": 1
+    },
+    {
+      "source": "notes/long.txt",
+      "outputs": 6
+    }
+  ],
+  "skipped": [],
+  "errors": [],
+  "findings": [
+    {
+      "kind": "grouped",
+      "line": 10,
+      "preview": "Kind only q8Zk[REDACTED:31] docvault:ignore[high_entropy]",
+      "fingerprint": "6816bcc96d5b5a1d",
+      "severity": "note",
+      "file": "notes/inline.txt.md",
+      "source": "notes/inline.txt"
+    },
+    {
+      "kind": "cloud_access_key",
+      "line": 11,
+      "preview": "Wrong kind AKIA[REDACTED:20] docvault:ignore[bearer_token]",
+      "fingerprint": "94a82f3dadbe4d50",
+      "file": "notes/inline.txt.md",
+      "source": "notes/inline.txt"
+    },
+    {
+      "kind": "ticket_key",
+      "line": 12,
+      "preview": "Ticket DEMO[REDACTED:17] and DEMO-KEY-ZZ99YY88",
+      "fingerprint": "e77d98117c05259b",
+      "severity": "error",
+      "file": "notes/inline.txt.md",
+      "source": "notes/inline.txt"
+    },
+    {
+      "kind": "ticket_key",
+      "line": 12,
+      "preview": "Ticket DEMO-KEY-AB12CD34 and DEMO[REDACTED:17]",
+      "fingerprint": "cb806f22714306c8",
+      "severity": "error",
+      "file": "notes/inline.txt.md",
+      "source": "notes/inline.txt"
+    },
+    {
+      "kind": "connection_password",
+      "line": 13,
+      "preview": "url postgres://demo_user:S3cretPass@db.example.test/app and pwd=hunt[REDACTED:8]; password = Pa55word",
+      "fingerprint": "7563bda2af5681a5",
+      "file": "notes/inline.txt.md",
+      "source": "notes/inline.txt"
+    },
+    {
+      "kind": "connection_password",
+      "line": 13,
+      "preview": "url postgres://demo_user:S3cretPass@db.example.test/app and pwd=hunter22; password = Pa55[REDACTED:8]",
+      "fingerprint": "8f2d7cb157180c6e",
+      "file": "notes/inline.txt.md",
+      "source": "notes/inline.txt"
+    },
+    {
+      "kind": "connection_password",
+      "line": 13,
+      "preview": "url postgres://demo_user:S3cr[REDACTED:10]@db.example.test/app and pwd=hunter22; password = Pa55word",
+      "fingerprint": "f1364199c92e7f40",
+      "file": "notes/inline.txt.md",
+      "source": "notes/inline.txt"
+    },
+    {
+      "kind": "cloud_access_key",
+      "line": 14,
+      "preview": "Google AIza[REDACTED:39] end",
+      "fingerprint": "db45a8dc8d084617",
+      "file": "notes/inline.txt.md",
+      "source": "notes/inline.txt"
+    },
+    {
+      "kind": "cloud_access_key",
+      "line": 15,
+      "preview": "AccountKey=AAAA[REDACTED:46]",
+      "fingerprint": "8d8c8d666fc432f4",
+      "file": "notes/inline.txt.md",
+      "source": "notes/inline.txt"
+    },
+    {
+      "kind": "cloud_access_key",
+      "line": 7,
+      "preview": "Baseline key AKIA[REDACTED:20] here",
+      "fingerprint": "caef38e95d040c27",
+      "file": "notes/known.txt.md",
+      "source": "notes/known.txt"
+    },
+    {
+      "kind": "cloud_access_key",
+      "line": 8,
+      "preview": "Expired baseline key AKIA[REDACTED:20] there",
+      "fingerprint": "a802226d0e197b8f",
+      "file": "notes/known.txt.md",
+      "source": "notes/known.txt"
+    },
+    {
+      "kind": "connection_password",
+      "line": 9,
+      "preview": "Non-ASCII caf\u00e9 password=pa\u00e9\u00e9[REDACTED:9]",
+      "fingerprint": "60cd5c8563954c59",
+      "file": "notes/known.txt.md",
+      "source": "notes/known.txt"
+    },
+    {
+      "kind": "cloud_access_key",
+      "line": 17,
+      "preview": "Tail key AKIA[REDACTED:20]",
+      "fingerprint": "06bf7278b35928e1",
+      "file": "notes/long.txt.parts/long.txt.part05.md",
+      "source": "notes/long.txt"
+    }
+  ],
+  "unchanged": [],
+  "removed": [],
+  "suppressed": [
+    {
+      "kind": "cloud_access_key",
+      "line": 7,
+      "preview": "Rotated key AKIA[REDACTED:20] docvault:ignore",
+      "fingerprint": "2b27ec76024ec765",
+      "file": "notes/inline.txt.md",
+      "source": "notes/inline.txt",
+      "reason": "inline"
+    },
+    {
+      "kind": "cloud_access_key",
+      "line": 9,
+      "preview": "Next line key ASIA[REDACTED:20]",
+      "fingerprint": "566c8c1e8d09f886",
+      "file": "notes/inline.txt.md",
+      "source": "notes/inline.txt",
+      "reason": "inline"
+    }
+  ],
+  "baseline_stale": 0,
+  "baseline_expired": [],
+  "detectors": {
+    "names": [
+      "ticket_key",
+      "grouped"
+    ],
+    "disable": [
+      "high_entropy"
+    ]
+  }
+}

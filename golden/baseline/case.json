@@ -1,0 +1,23 @@
+{
+  "args": [
+    "--incremental",
+    "--baseline",
+    "{extra}/baseline.json",
+    "--today",
+    "2026-06-15",
+    "--fail-on-findings",
+    "--sarif",
+    "{out}/findings.sarif"
+  ],
+  "exit": 3,
+  "input": "defects",
+  "stdout": [
+    "Converted 13 files, skipped 1, errors 0, findings 3",
+    "Suppressed: 3 (inline 1, baseline 2)",
+    "Baseline entries expired: 1",
+    "  EXPIRED engineering/deploy_runbook.docx [cloud_access_key] until 2026-01-01 (650c3735bf4ba81a)",
+    "  engineering/deploy_runbook.docx.md:15 [cloud_access_key] Service account key: AKIA[REDACTED:20]",
+    "  engineering/notes.txt.md:10 [private_key] [REDACTED PRIVATE KEY BLOCK]",
+    "  finance/budget.xlsx.md:18 [bearer_token] | api_token | Bearer eyJh[REDACTED:59] |"
+  ]
+}

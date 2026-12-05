@@ -1,0 +1,11 @@
+{
+  "args": [
+    "--max-chars",
+    "8000",
+    "--incremental"
+  ],
+  "exit": 0,
+  "stdout": [
+    "Converted 6 files, skipped 0, errors 0, findings 0"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "converted": [
+    {
+      "source": "a/index.txt",
+      "outputs": 1
+    },
+    {
+      "source": "a/page.txt",
+      "outputs": 1
+    },
+    {
+      "source": "b/page.txt",
+      "outputs": 1
+    },
+    {
+      "source": "docs/caf\u00e9 \u00fcber.txt",
+      "outputs": 1
+    },
+    {
+      "source": "docs/guide.html",
+      "outputs": 1
+    },
+    {
+      "source": "docs/notes.txt",
+      "outputs": 1
+    }
+  ],
+  "skipped": [],
+  "errors": [],
+  "findings": [],
+  "unchanged": [],
+  "removed": [],
+  "suppressed": [],
+  "baseline_stale": 0,
+  "baseline_expired": []
+}
